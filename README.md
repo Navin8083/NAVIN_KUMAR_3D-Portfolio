@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Navin Kumar - Futuristic 3D Software Engineer Portfolio
 
 > **"Engineering Ideas Into Intelligent Experiences."**
@@ -159,3 +160,6 @@ npm run build
 ```
 The optimized bundle will be generated in the `dist/` directory, ready to deploy to **Vercel, Netlify, Cloudflare Pages, or GitHub Pages**.
 
+=======
+# NAVIN_KUMAR_3D-Portfolio
+>>>>>>> d4ef28b8e37c3125c0426743d588bf0f9bff55fb
